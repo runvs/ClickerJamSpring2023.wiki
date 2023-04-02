@@ -1,0 +1,15 @@
+# Ideas
+
+## PCB Board Tester
+* starts as 1d PCB, gets into multi layer pcb with varying color (or number) inputs
+* Aim is to get an understanding of the "world conquer device" presented as an black box
+* First you click electrons manually, later perhaps busses or multi input inputs
+
+## Dwarf mining city (other direction is "down")
+* We need to go deeper
+* Needs two have two resources (e.g. Depth and Gold)
+* More Depth means more gold, but higher resistance
+** Requires Pickax smith
+* Keep Trolls/Balrogs at bay with military
+* Events: 
+** Big Monster, can spend gold or depth to avoid losing the other
