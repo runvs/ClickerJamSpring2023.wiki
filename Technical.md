@@ -5,4 +5,5 @@
 
 Menu: 
 * 1/3rd of screen width, full height
-* 133 x 270 px
+* 134 x 270 px
+* Button size: 120 x 20
