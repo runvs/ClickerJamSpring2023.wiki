@@ -21,6 +21,9 @@
  * advanced: populated by sprites of dwarves
  * more advanced: populated also by monsters
 
+### Rock types
+https://en.wikipedia.org/wiki/List_of_rock_types
+
 # Discarded Ideas
 
 ## PCB Board Tester
