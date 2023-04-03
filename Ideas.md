@@ -14,7 +14,12 @@
 ### Possible Fluffs and details
 * Purchasing a "Banker" gives you a certain interest rate
 
-
+### Further evolution of GUI
+![image](https://user-images.githubusercontent.com/43723071/229574587-07fe9fcd-b62c-4cf6-84d8-089270ebea2a.png)
+ * animated, downwards "growing" mine shaft
+ * procedural generated rock and mineral layers
+ * advanced: populated by sprites of dwarves
+ * more advanced: populated also by monsters
 
 # Discarded Ideas
 
